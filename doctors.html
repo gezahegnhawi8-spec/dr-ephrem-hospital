@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Doctors & Specialists | Dr. Ephrem Hospital</title>
+  <meta name="description" content="Meet the renowned medical consultants, surgeons, and physicians at Dr. Ephrem Hospital led by Chief Medical Director Dr. Ephrem.">
+  
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Announcement & Emergency Bar -->
+  <div class="top-bar d-none d-md-block">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center">
+        <div class="d-flex align-items-center gap-4">
+          <div class="top-bar-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>[124 Medical Boulevard, Health District - Placeholder]</span>
+          </div>
+          <div class="top-bar-item">
+            <i class="fas fa-clock"></i>
+            <span>Mon - Sun: 24/7 Emergency & Inpatient Services</span>
+          </div>
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <div class="top-bar-item">
+            <i class="fas fa-envelope"></i>
+            <span>contact@drephremhospital.org</span>
+          </div>
+          <a href="tel:+15550192834" class="btn btn-emergency btn-sm py-1 px-3">
+            <i class="fas fa-ambulance"></i> Emergency: [ +1 (555) 019-2834 ]
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Bar -->
+  <nav class="navbar navbar-expand-lg main-navbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <div class="brand-icon-box">
+          <i class="fas fa-hospital-user"></i>
+        </div>
+        <div class="brand-text-wrap">
+          <span class="brand-title">Dr. Ephrem</span>
+          <span class="brand-subtitle">Hospital & Specialty Center</span>
+        </div>
+      </a>
+      
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="departments.html">Departments</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="doctors.html">Our Doctors</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="appointment.html">Appointment</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact Us</a>
+          </li>
+        </ul>
+        <div class="d-flex align-items-center gap-2">
+          <a href="appointment.html" class="btn btn-primary-custom">
+            <i class="far fa-calendar-check"></i> Book Appointment
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container position-relative" style="z-index: 2;">
+      <h1>Our Medical Specialists & Physicians</h1>
+      <div class="breadcrumb-custom">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right fa-xs"></i>
+        <span class="active">Our Doctors</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Doctors Directory Section -->
+  <section class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <div class="badge-subtle">Medical Staff</div>
+        <h2 class="section-title">Dedicated Healthcare Leaders</h2>
+        <p class="section-desc">Our board-certified medical faculty brings together decades of clinical experience, innovative therapies, and deeply compassionate patient care.</p>
+      </div>
+
+      <!-- Live Search & Filter Bar -->
+      <div class="row justify-content-center mb-4">
+        <div class="col-md-6 col-lg-5">
+          <div class="input-group mb-4 shadow-sm" style="border-radius: var(--radius-full); overflow: hidden; border: 1.5px solid var(--border-color);">
+            <span class="input-group-text bg-white border-0 text-muted ps-4">
+              <i class="fas fa-search"></i>
+            </span>
+            <input type="text" id="doctorSearchInput" class="form-control border-0 py-3 ps-2" placeholder="Search doctor by name, specialty, or discipline...">
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-btn-group">
+        <button class="filter-btn active" data-filter="all">All Specialties</button>
+        <button class="filter-btn" data-filter="general">General Medicine</button>
+        <button class="filter-btn" data-filter="cardiology">Cardiology</button>
+        <button class="filter-btn" data-filter="neurology">Neurology</button>
+        <button class="filter-btn" data-filter="pediatrics">Pediatrics</button>
+        <button class="filter-btn" data-filter="orthopedics">Orthopedics</button>
+        <button class="filter-btn" data-filter="emergency">Emergency</button>
+      </div>
+
+      <!-- Doctor Cards Grid -->
+      <div class="row g-4" id="doctorsContainer">
+
+        <!-- Doctor 1: Dr. Ephrem (Featured Lead Doctor) -->
+        <div class="col-md-6 col-lg-4 doctor-item" data-department="general">
+          <div class="doctor-card border-primary" style="border: 2px solid var(--teal-primary) !important;">
+            <div class="doctor-img-wrapper">
+              <img id="doctorCardEphrem" src="images/dr-ephrem-card.jpg" onerror="this.onerror=null; this.src='images/dr-ephrem.jpg';" alt="Dr. Ephrem - Chief Medical Director">
+              <span class="doctor-dept-badge bg-primary"><i class="fas fa-star text-warning me-1"></i> Chief Director</span>
+            </div>
+            <div class="doctor-content">
+              <h4>Dr. Ephrem</h4>
+              <div class="doctor-designation">Chief Medical Officer & Consultant Physician</div>
+              <div class="doctor-experience">
+                <i class="fas fa-award text-teal" style="color: var(--teal-primary);"></i>
+                <span>MD, Board Certified Internal & Emergency Medicine</span>
+              </div>
+              <p class="doctor-bio">
+                Founder and Medical Director. Dr. Ephrem oversees clinical protocols, multi-specialty triage, patient outcomes, and advanced general internal care.
+              </p>
+              <div class="doctor-footer">
+                <span class="small text-muted"><i class="far fa-clock me-1"></i> Mon - Fri (Appt)</span>
+                <a href="appointment.html?dept=General+Medicine&doctor=Dr.+Ephrem" class="btn btn-sm btn-primary-custom py-2 px-3">
+                  Book Dr. Ephrem
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 2: Dr. Sophia Patel (Cardiology) -->
+        <div class="col-md-6 col-lg-4 doctor-item" data-department="cardiology">
+          <div class="doctor-card">
+            <div class="doctor-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80" alt="Dr. Sophia Patel">
+              <span class="doctor-dept-badge">Cardiology</span>
+            </div>
+            <div class="doctor-content">
+              <h4>Dr. Sophia Patel [Placeholder]</h4>
+              <div class="doctor-designation">Senior Interventional Cardiologist</div>
+              <div class="doctor-experience">
+                <i class="fas fa-award text-teal" style="color: var(--teal-primary);"></i>
+                <span>MD, FACC - 14+ Years Experience</span>
+              </div>
+              <p class="doctor-bio">
+                Specializing in coronary angiography, stent placement, heart failure management, and comprehensive preventive cardiology.
+              </p>
+              <div class="doctor-footer">
+                <span class="small text-muted"><i class="far fa-clock me-1"></i> Mon, Wed, Fri</span>
+                <a href="appointment.html?dept=Cardiology&doctor=Dr.+Sophia+Patel" class="btn btn-sm btn-outline-teal py-2 px-3">
+                  Book Consultation
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 3: Dr. Marcus Vance (Neurology) -->
+        <div class="col-md-6 col-lg-4 doctor-item" data-department="neurology">
+          <div class="doctor-card">
+            <div class="doctor-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80" alt="Dr. Marcus Vance">
+              <span class="doctor-dept-badge">Neurology</span>
+            </div>
+            <div class="doctor-content">
+              <h4>Dr. Marcus Vance [Placeholder]</h4>
+              <div class="doctor-designation">Head of Neurology & Spine Center</div>
+              <div class="doctor-experience">
+                <i class="fas fa-award text-teal" style="color: var(--teal-primary);"></i>
+                <span>MD, PhD Neurology - 16+ Years Experience</span>
+              </div>
+              <p class="doctor-bio">
+                Expert in acute stroke management, neuropathy, neuro-critical monitoring, epilepsy treatments, and neuro-rehabilitation therapy.
+              </p>
+              <div class="doctor-footer">
+                <span class="small text-muted"><i class="far fa-clock me-1"></i> Tue, Thu, Sat</span>
+                <a href="appointment.html?dept=Neurology&doctor=Dr.+Marcus+Vance" class="btn btn-sm btn-outline-teal py-2 px-3">
+                  Book Consultation
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 4: Dr. Maya Lin (Pediatrics) -->
+        <div class="col-md-6 col-lg-4 doctor-item" data-department="pediatrics">
+          <div class="doctor-card">
+            <div class="doctor-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1594824813524-8b650fb16091?auto=format&fit=crop&w=600&q=80" alt="Dr. Maya Lin">
+              <span class="doctor-dept-badge">Pediatrics</span>
+            </div>
+            <div class="doctor-content">
+              <h4>Dr. Maya Lin [Placeholder]</h4>
+              <div class="doctor-designation">Chief of Pediatric Medicine & Neonatology</div>
+              <div class="doctor-experience">
+                <i class="fas fa-award text-teal" style="color: var(--teal-primary);"></i>
+                <span>MD, FAAP - 12+ Years Experience</span>
+              </div>
+              <p class="doctor-bio">
+                Dedicated to newborn intensive care, childhood developmental milestones, immunization regimes, and adolescent health.
+              </p>
+              <div class="doctor-footer">
+                <span class="small text-muted"><i class="far fa-clock me-1"></i> Mon - Sat</span>
+                <a href="appointment.html?dept=Pediatrics&doctor=Dr.+Maya+Lin" class="btn btn-sm btn-outline-teal py-2 px-3">
+                  Book Consultation
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 5: Dr. Robert Sterling (Orthopedics) -->
+        <div class="col-md-6 col-lg-4 doctor-item" data-department="orthopedics">
+          <div class="doctor-card">
+            <div class="doctor-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80" alt="Dr. Robert Sterling">
+              <span class="doctor-dept-badge">Orthopedics</span>
+            </div>
+            <div class="doctor-content">
+              <h4>Dr. Robert Sterling [Placeholder]</h4>
+              <div class="doctor-designation">Lead Orthopedic & Joint Surgeon</div>
+              <div class="doctor-experience">
+                <i class="fas fa-award text-teal" style="color: var(--teal-primary);"></i>
+                <span>MS Ortho, FRCS - 15+ Years Experience</span>
+              </div>
+              <p class="doctor-bio">
+                Pioneering minimally invasive hip & knee replacements, arthroscopy, sports injury rehabilitation, and trauma bone reconstruction.
+              </p>
+              <div class="doctor-footer">
+                <span class="small text-muted"><i class="far fa-clock me-1"></i> Mon, Wed, Thu</span>
+                <a href="appointment.html?dept=Orthopedics&doctor=Dr.+Robert+Sterling" class="btn btn-sm btn-outline-teal py-2 px-3">
+                  Book Consultation
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Doctor 6: Dr. Alan Mitchell (Emergency) -->
+        <div class="col-md-6 col-lg-4 doctor-item" data-department="emergency">
+          <div class="doctor-card">
+            <div class="doctor-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=600&q=80" alt="Dr. Alan Mitchell">
+              <span class="doctor-dept-badge bg-danger">Emergency Care</span>
+            </div>
+            <div class="doctor-content">
+              <h4>Dr. Alan Mitchell [Placeholder]</h4>
+              <div class="doctor-designation">Director of Emergency & Trauma Care</div>
+              <div class="doctor-experience">
+                <i class="fas fa-award text-teal" style="color: var(--teal-primary);"></i>
+                <span>MD, FACEP - 11+ Years Experience</span>
+              </div>
+              <p class="doctor-bio">
+                Leads the 24/7 rapid response team, acute trauma resuscitation, toxicological emergencies, and disaster response preparedness.
+              </p>
+              <div class="doctor-footer">
+                <span class="small text-muted"><i class="far fa-clock me-1"></i> 24/7 On-Duty Rotations</span>
+                <a href="tel:+15550192834" class="btn btn-sm btn-danger py-2 px-3">
+                  Emergency Line
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- No Doctors Found State -->
+      <div id="noDoctorsFound" class="text-center py-5" style="display: none;">
+        <div class="p-4 bg-light rounded-4 d-inline-block border">
+          <i class="fas fa-user-slash fa-3x text-muted mb-3"></i>
+          <h5>No Doctors Found Matching Your Search</h5>
+          <p class="text-muted small mb-0">Try clearing your search keyword or selecting a different specialty filter.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner Section -->
+  <section class="py-5 position-relative text-white" style="background: linear-gradient(135deg, var(--navy-primary) 0%, var(--navy-dark) 100%);">
+    <div class="container py-4">
+      <div class="row align-items-center justify-content-between g-4">
+        <div class="col-lg-8">
+          <h2 class="text-white fw-bold mb-3">Schedule a Consultation With Our Medical Specialists</h2>
+          <p class="text-light mb-0 lead fs-6">
+            Get personalized medical guidance, second opinions, and dedicated clinical evaluations from Dr. Ephrem and our medical team.
+          </p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a href="appointment.html" class="btn btn-primary-custom btn-lg me-2">
+            <i class="far fa-calendar-alt"></i> Book Appointment Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="brand-icon-box" style="width: 40px; height: 40px; font-size: 1.1rem;">
+              <i class="fas fa-hospital-user"></i>
+            </div>
+            <div>
+              <h5 class="text-white mb-0 fw-bold">Dr. Ephrem Hospital</h5>
+              <small class="text-teal-accent" style="color: var(--teal-accent);">Specialty & Emergency Center</small>
+            </div>
+          </div>
+          <p class="text-muted small mb-3">
+            Providing trusted clinical excellence, 24/7 acute trauma response, and comprehensive multi-specialty medical care dedicated to the health and well-being of our community.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h5 class="footer-widget-title">Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right fa-xs"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right fa-xs"></i> About Us</a></li>
+            <li><a href="departments.html"><i class="fas fa-chevron-right fa-xs"></i> Departments</a></li>
+            <li><a href="doctors.html"><i class="fas fa-chevron-right fa-xs"></i> Our Doctors</a></li>
+            <li><a href="appointment.html"><i class="fas fa-chevron-right fa-xs"></i> Appointment</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right fa-xs"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-widget-title">Medical Care</h5>
+          <ul class="footer-links">
+            <li><a href="departments.html#cardiology"><i class="fas fa-chevron-right fa-xs"></i> Cardiology</a></li>
+            <li><a href="departments.html#neurology"><i class="fas fa-chevron-right fa-xs"></i> Neurology & Spine</a></li>
+            <li><a href="departments.html#pediatrics"><i class="fas fa-chevron-right fa-xs"></i> Pediatrics</a></li>
+            <li><a href="departments.html#orthopedics"><i class="fas fa-chevron-right fa-xs"></i> Orthopedics</a></li>
+            <li><a href="departments.html#general"><i class="fas fa-chevron-right fa-xs"></i> Internal Medicine</a></li>
+            <li><a href="departments.html#emergency"><i class="fas fa-chevron-right fa-xs"></i> 24/7 Trauma Care</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-widget-title">Working Hours</h5>
+          <table class="w-100 footer-hours-table text-muted small mb-3">
+            <tbody>
+              <tr>
+                <td>Emergency & ICU:</td>
+                <td class="text-end text-white fw-bold">24 Hours / 7 Days</td>
+              </tr>
+              <tr>
+                <td>Outpatient Clinic:</td>
+                <td class="text-end text-white">Mon - Fri: 8:00 AM - 8:00 PM</td>
+              </tr>
+              <tr>
+                <td>Saturday:</td>
+                <td class="text-end text-white">8:30 AM - 6:00 PM</td>
+              </tr>
+              <tr>
+                <td>Sunday:</td>
+                <td class="text-end text-white">Urgent Care Only</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="p-3 rounded-3" style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1);">
+            <div class="small text-white fw-bold mb-1"><i class="fas fa-phone-alt text-danger me-2"></i>Emergency Direct Line</div>
+            <a href="tel:+15550192834" class="text-teal-accent fw-bold fs-6 text-decoration-none" style="color: var(--teal-accent);">[ +1 (555) 019-2834 ]</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-md-start mb-2 mb-md-0">
+            <p class="mb-0">&copy; 2026 Dr. Ephrem Hospital & Healthcare Center. All Rights Reserved. (Frontend Prototype)</p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <small class="text-muted">Disclaimer: All doctor and hospital credentials presented are placeholder representations.</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Global Scripts -->
+  <script src="js/main.js"></script>
+  <!-- Doctors Filter Script -->
+  <script src="js/doctors.js"></script>
+</body>
+</html>
+

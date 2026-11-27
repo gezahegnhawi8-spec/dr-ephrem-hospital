@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medical Departments | Dr. Ephrem Hospital</title>
+  <meta name="description" content="Explore clinical departments at Dr. Ephrem Hospital: Cardiology, Neurology, Pediatrics, Orthopedics, Trauma, Dental, Internal Medicine, and Diagnostics.">
+  
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Announcement & Emergency Bar -->
+  <div class="top-bar d-none d-md-block">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center">
+        <div class="d-flex align-items-center gap-4">
+          <div class="top-bar-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>[124 Medical Boulevard, Health District - Placeholder]</span>
+          </div>
+          <div class="top-bar-item">
+            <i class="fas fa-clock"></i>
+            <span>Mon - Sun: 24/7 Emergency & Inpatient Services</span>
+          </div>
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <div class="top-bar-item">
+            <i class="fas fa-envelope"></i>
+            <span>contact@drephremhospital.org</span>
+          </div>
+          <a href="tel:+15550192834" class="btn btn-emergency btn-sm py-1 px-3">
+            <i class="fas fa-ambulance"></i> Emergency: [ +1 (555) 019-2834 ]
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Bar -->
+  <nav class="navbar navbar-expand-lg main-navbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <div class="brand-icon-box">
+          <i class="fas fa-hospital-user"></i>
+        </div>
+        <div class="brand-text-wrap">
+          <span class="brand-title">Dr. Ephrem</span>
+          <span class="brand-subtitle">Hospital & Specialty Center</span>
+        </div>
+      </a>
+      
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="departments.html">Departments</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="doctors.html">Our Doctors</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="appointment.html">Appointment</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact Us</a>
+          </li>
+        </ul>
+        <div class="d-flex align-items-center gap-2">
+          <a href="appointment.html" class="btn btn-primary-custom">
+            <i class="far fa-calendar-check"></i> Book Appointment
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container position-relative" style="z-index: 2;">
+      <h1>Medical Specialties & Departments</h1>
+      <div class="breadcrumb-custom">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right fa-xs"></i>
+        <span class="active">Departments</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro Note -->
+  <section class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <div class="badge-subtle">Comprehensive Care</div>
+        <h2 class="section-title">Specialized Clinical Disciplines</h2>
+        <p class="section-desc">Each department is headed by board-certified senior medical consultants, assisted by advanced imaging suites, dedicated nursing units, and multidisciplinary treatment protocols.</p>
+      </div>
+
+      <!-- Department List Detailed Cards -->
+      <div class="row g-4">
+        <!-- Cardiology -->
+        <div class="col-lg-6" id="cardiology">
+          <div class="dept-card">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <div class="dept-icon-wrapper mb-0">
+                <i class="fas fa-heart-pulse"></i>
+              </div>
+              <span class="badge bg-danger-subtle text-danger px-3 py-2 rounded-pill fw-bold">24/7 Acute Cath Lab</span>
+            </div>
+            <h4>Cardiology & Vascular Center</h4>
+            <p>
+              Specializing in diagnosing and treating all cardiovascular conditions, cardiac arrhythmias, coronary artery disease, heart failure, and vascular anomalies with minimally invasive interventions.
+            </p>
+            <div class="row g-2 mb-3">
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Echocardiography (2D/3D)</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Cardiac CT & Angiography</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Pacemaker Implantation</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Rehabilitation Clinic</small></div>
+            </div>
+            <div class="dept-card-footer mt-auto">
+              <a href="doctors.html?filter=Cardiology"><i class="fas fa-user-md me-1"></i> View Cardiologists</a>
+              <a href="appointment.html?dept=Cardiology" class="btn btn-sm btn-primary-custom py-2 px-3">Book Appointment</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Neurology -->
+        <div class="col-lg-6" id="neurology">
+          <div class="dept-card">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <div class="dept-icon-wrapper mb-0">
+                <i class="fas fa-brain"></i>
+              </div>
+              <span class="badge bg-primary-subtle text-primary px-3 py-2 rounded-pill fw-bold">Stroke Intervention Unit</span>
+            </div>
+            <h4>Neurology & Neuro-Surgery</h4>
+            <p>
+              Offering comprehensive neurological evaluations, neuro-radiology, stroke rehabilitation, epilepsy management, headache clinics, and precision microscopic spinal surgeries.
+            </p>
+            <div class="row g-2 mb-3">
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Digital EEG / EMG Suites</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Acute Stroke Thrombolysis</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Minimally Invasive Spine Surgery</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Neuro-Critical ICU</small></div>
+            </div>
+            <div class="dept-card-footer mt-auto">
+              <a href="doctors.html?filter=Neurology"><i class="fas fa-user-md me-1"></i> View Neurologists</a>
+              <a href="appointment.html?dept=Neurology" class="btn btn-sm btn-primary-custom py-2 px-3">Book Appointment</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pediatrics -->
+        <div class="col-lg-6" id="pediatrics">
+          <div class="dept-card">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <div class="dept-icon-wrapper mb-0">
+                <i class="fas fa-baby"></i>
+              </div>
+              <span class="badge bg-success-subtle text-success px-3 py-2 rounded-pill fw-bold">Level III NICU</span>
+            </div>
+            <h4>Pediatrics & Adolescent Medicine</h4>
+            <p>
+              A child-friendly environment providing compassionate medical attention from early infancy to young adulthood, including neonatal critical care, preventive vaccinations, and developmental medicine.
+            </p>
+            <div class="row g-2 mb-3">
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Pediatric Intensive Care</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Growth & Nutrition Clinics</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Child Immunization Schedule</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Pediatric Emergency Room</small></div>
+            </div>
+            <div class="dept-card-footer mt-auto">
+              <a href="doctors.html?filter=Pediatrics"><i class="fas fa-user-md me-1"></i> View Pediatricians</a>
+              <a href="appointment.html?dept=Pediatrics" class="btn btn-sm btn-primary-custom py-2 px-3">Book Appointment</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Orthopedics -->
+        <div class="col-lg-6" id="orthopedics">
+          <div class="dept-card">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <div class="dept-icon-wrapper mb-0">
+                <i class="fas fa-bone"></i>
+              </div>
+              <span class="badge bg-info-subtle text-info px-3 py-2 rounded-pill fw-bold">Joint Replacement</span>
+            </div>
+            <h4>Orthopedics & Sports Medicine</h4>
+            <p>
+              Advanced musculoskeletal care covering complex trauma reconstruction, robotic-assisted total hip and knee arthroplasty, tendon repairs, and personalized physical rehabilitation.
+            </p>
+            <div class="row g-2 mb-3">
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Arthroscopic Knee / Shoulder</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Complex Bone Fracture Care</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Sports Injury Therapy</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Dedicated Physiotherapy Gym</small></div>
+            </div>
+            <div class="dept-card-footer mt-auto">
+              <a href="doctors.html?filter=Orthopedics"><i class="fas fa-user-md me-1"></i> View Orthopedists</a>
+              <a href="appointment.html?dept=Orthopedics" class="btn btn-sm btn-primary-custom py-2 px-3">Book Appointment</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- General Medicine -->
+        <div class="col-lg-6" id="general">
+          <div class="dept-card">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <div class="dept-icon-wrapper mb-0">
+                <i class="fas fa-stethoscope"></i>
+              </div>
+              <span class="badge bg-secondary-subtle text-dark px-3 py-2 rounded-pill fw-bold">Supervised by Dr. Ephrem</span>
+            </div>
+            <h4>Internal & Preventive Medicine</h4>
+            <p>
+              The cornerstone of our medical ecosystem. Providing comprehensive clinical diagnostics, treatment of complex multisystem conditions, diabetes and endocrine balance, and full-body executive wellness checks.
+            </p>
+            <div class="row g-2 mb-3">
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Chronic Disease Clinics</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Executive Health Screening</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Infectious Disease Triage</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Geriatric & Senior Wellness</small></div>
+            </div>
+            <div class="dept-card-footer mt-auto">
+              <a href="doctors.html?filter=General"><i class="fas fa-user-md me-1"></i> View Physicians</a>
+              <a href="appointment.html?dept=General+Medicine" class="btn btn-sm btn-primary-custom py-2 px-3">Book Appointment</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Emergency & Trauma -->
+        <div class="col-lg-6" id="emergency">
+          <div class="dept-card">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <div class="dept-icon-wrapper mb-0">
+                <i class="fas fa-truck-medical"></i>
+              </div>
+              <span class="badge bg-danger text-white px-3 py-2 rounded-pill fw-bold">24/7 Continuous Emergency</span>
+            </div>
+            <h4>Emergency & Acute Trauma Center</h4>
+            <p>
+              Always open and ready. Fully equipped with dedicated resuscitation bays, immediate point-of-care diagnostics, automated defibrillators, and an on-call emergency surgical team.
+            </p>
+            <div class="row g-2 mb-3">
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Immediate Triage Protocol</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>24/7 On-Call Surgeons</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Trauma Resuscitation Suite</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>ICU Ambulance Fleet</small></div>
+            </div>
+            <div class="dept-card-footer mt-auto">
+              <a href="tel:+15550192834" class="text-danger fw-bold"><i class="fas fa-phone-alt me-1"></i> Emergency Hotline</a>
+              <a href="tel:+15550192834" class="btn btn-sm btn-danger py-2 px-3">Call Hotline Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dental & Maxillofacial -->
+        <div class="col-lg-6" id="dental">
+          <div class="dept-card">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <div class="dept-icon-wrapper mb-0">
+                <i class="fas fa-tooth"></i>
+              </div>
+              <span class="badge bg-light text-dark px-3 py-2 rounded-pill fw-bold">Laser Dentistry</span>
+            </div>
+            <h4>Dental & Maxillofacial Care</h4>
+            <p>
+              Modern oral medicine covering cosmetic dental restorations, orthodontic corrections, implantology, wisdom tooth oral surgery, and periodontal health.
+            </p>
+            <div class="row g-2 mb-3">
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Digital Dental X-Rays</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Dental Implants & Crowns</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Cosmetic Veneers & Whitening</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Pediatric Dental Care</small></div>
+            </div>
+            <div class="dept-card-footer mt-auto">
+              <a href="doctors.html?filter=Dental"><i class="fas fa-user-md me-1"></i> View Dentists</a>
+              <a href="appointment.html?dept=Dental" class="btn btn-sm btn-primary-custom py-2 px-3">Book Appointment</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ophthalmology -->
+        <div class="col-lg-6" id="ophthalmology">
+          <div class="dept-card">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <div class="dept-icon-wrapper mb-0">
+                <i class="fas fa-eye"></i>
+              </div>
+              <span class="badge bg-warning-subtle text-dark px-3 py-2 rounded-pill fw-bold">Micro-Incision Eye Care</span>
+            </div>
+            <h4>Ophthalmology & Vision Clinic</h4>
+            <p>
+              Dedicated to vision preservation and ocular therapies, offering laser glaucoma treatment, phacoemulsification cataract surgeries, corneal topography, and diabetic retinopathy screenings.
+            </p>
+            <div class="row g-2 mb-3">
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Cataract Phaco Surgery</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Glaucoma Pressure Triage</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Diabetic Retina Laser</small></div>
+              <div class="col-6"><small class="text-muted"><i class="fas fa-check text-success me-2"></i>Refraction & Contact Lenses</small></div>
+            </div>
+            <div class="dept-card-footer mt-auto">
+              <a href="doctors.html?filter=Ophthalmology"><i class="fas fa-user-md me-1"></i> View Specialists</a>
+              <a href="appointment.html?dept=Ophthalmology" class="btn btn-sm btn-primary-custom py-2 px-3">Book Appointment</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner Section -->
+  <section class="py-5 position-relative text-white" style="background: linear-gradient(135deg, var(--navy-primary) 0%, var(--navy-dark) 100%);">
+    <div class="container py-4">
+      <div class="row align-items-center justify-content-between g-4">
+        <div class="col-lg-8">
+          <h2 class="text-white fw-bold mb-3">Looking for a Specific Medical Procedure or Doctor?</h2>
+          <p class="text-light mb-0 lead fs-6">
+            Our patient coordination officers can assist in matching you with the appropriate specialty and consultant physician.
+          </p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a href="appointment.html" class="btn btn-primary-custom btn-lg me-2">
+            <i class="far fa-calendar-alt"></i> Book Appointment
+          </a>
+          <a href="contact.html" class="btn btn-outline-light rounded-pill px-4 py-2 mt-2 mt-sm-0">
+            Contact Support
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <div class="brand-icon-box" style="width: 40px; height: 40px; font-size: 1.1rem;">
+              <i class="fas fa-hospital-user"></i>
+            </div>
+            <div>
+              <h5 class="text-white mb-0 fw-bold">Dr. Ephrem Hospital</h5>
+              <small class="text-teal-accent" style="color: var(--teal-accent);">Specialty & Emergency Center</small>
+            </div>
+          </div>
+          <p class="text-muted small mb-3">
+            Providing trusted clinical excellence, 24/7 acute trauma response, and comprehensive multi-specialty medical care dedicated to the health and well-being of our community.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h5 class="footer-widget-title">Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right fa-xs"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right fa-xs"></i> About Us</a></li>
+            <li><a href="departments.html"><i class="fas fa-chevron-right fa-xs"></i> Departments</a></li>
+            <li><a href="doctors.html"><i class="fas fa-chevron-right fa-xs"></i> Our Doctors</a></li>
+            <li><a href="appointment.html"><i class="fas fa-chevron-right fa-xs"></i> Appointment</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right fa-xs"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-widget-title">Medical Care</h5>
+          <ul class="footer-links">
+            <li><a href="departments.html#cardiology"><i class="fas fa-chevron-right fa-xs"></i> Cardiology</a></li>
+            <li><a href="departments.html#neurology"><i class="fas fa-chevron-right fa-xs"></i> Neurology & Spine</a></li>
+            <li><a href="departments.html#pediatrics"><i class="fas fa-chevron-right fa-xs"></i> Pediatrics</a></li>
+            <li><a href="departments.html#orthopedics"><i class="fas fa-chevron-right fa-xs"></i> Orthopedics</a></li>
+            <li><a href="departments.html#general"><i class="fas fa-chevron-right fa-xs"></i> Internal Medicine</a></li>
+            <li><a href="departments.html#emergency"><i class="fas fa-chevron-right fa-xs"></i> 24/7 Trauma Care</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-widget-title">Working Hours</h5>
+          <table class="w-100 footer-hours-table text-muted small mb-3">
+            <tbody>
+              <tr>
+                <td>Emergency & ICU:</td>
+                <td class="text-end text-white fw-bold">24 Hours / 7 Days</td>
+              </tr>
+              <tr>
+                <td>Outpatient Clinic:</td>
+                <td class="text-end text-white">Mon - Fri: 8:00 AM - 8:00 PM</td>
+              </tr>
+              <tr>
+                <td>Saturday:</td>
+                <td class="text-end text-white">8:30 AM - 6:00 PM</td>
+              </tr>
+              <tr>
+                <td>Sunday:</td>
+                <td class="text-end text-white">Urgent Care Only</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="p-3 rounded-3" style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1);">
+            <div class="small text-white fw-bold mb-1"><i class="fas fa-phone-alt text-danger me-2"></i>Emergency Direct Line</div>
+            <a href="tel:+15550192834" class="text-teal-accent fw-bold fs-6 text-decoration-none" style="color: var(--teal-accent);">[ +1 (555) 019-2834 ]</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-md-start mb-2 mb-md-0">
+            <p class="mb-0">&copy; 2026 Dr. Ephrem Hospital & Healthcare Center. All Rights Reserved. (Frontend Prototype)</p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <small class="text-muted">Disclaimer: All doctor and hospital credentials presented are placeholder representations.</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Global Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
+
